@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Backend`**
 
-Buscando a primeira oportunidade na área, natural do Rio de Janeiro.  Atualmente, estou cursando Análise e Desenvolvimento de Sistemas. Sou apaixonado por tecnologia e pela resolução de problemas através dela. 
+Buscando a primeira oportunidade na área, natural do Rio de Janeiro.  Atualmente, estou cursando Análise e Desenvolvimento de Sistemas. Sou apaixonado pela resolução de problemas através da tecnologia. 
 
 
 
